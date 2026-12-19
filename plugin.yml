@@ -1,0 +1,16 @@
+name: SteveBot
+version: 1.0
+main: dev.stevebot.SteveBotPlugin
+api-version: '1.21'
+depend: [Citizens]
+description: AI fake-player bot (mine, craft, build, PvP, nether, chat)
+commands:
+  bot:
+    description: SteveBot control
+    usage: /bot <spawn|remove|list|tp|goal|follow|stay|come|say|pvp|inv|target|reload>
+permissions:
+  stevebot.admin:
+    default: op
+  stevebot.exempt:
+    default: false
+    description: players the bot never attacks

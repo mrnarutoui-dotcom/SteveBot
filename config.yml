@@ -1,0 +1,90 @@
+# ===== SteveBot =====
+auto-spawn: []            # مثال: ["Steve"]  -> موقع بالا اومدن سرور خودکار اسپان میشه
+skin: ""                  # اسم اسکین (خالی = همون اسم بات)
+respawn-delay-seconds: 4
+recover-items: true       # بعد مرگ میره آیتماشو از زمین برمیداره
+mining-speed: 1.0         # بیشتر = سریعتر ماین میکنه
+ore-sense-radius: 10      # شعاع حس کردن اور
+smelt-ticks-per-item: 20
+
+pvp:
+  mode: retaliate         # off | retaliate (فقط وقتی بهش حمله بشه) | aggressive (به همه پلیرا حمله میکنه)
+  aggro-range: 20
+  crit-chance: 0.45
+  shield-block-chance: 0.5
+  exempt-players: []
+
+house:
+  size: 7
+  auto-build: true
+
+diamond:
+  target: 13              # 3 کلنگ + 2 شمشیر + 8 جلیقه
+
+portal:
+  assume-water-bucket: true   # برای ساخت آبسیدین از لاوا
+
+netherite:
+  pieces: 2               # شمشیر + جلیقه
+
+talk:
+  enabled: true
+  language: fa            # fa | en  (با پیام پلیرا خودش عوض میشه)
+  idle-min-seconds: 150
+  idle-max-seconds: 420
+  jokes-fa:
+    - "دیروز یه کریپر بغلم کرد... هنوز گوشام زنگ میزنه."
+    - "من نمیمیرم، فقط ریسپاون میشم. مثل ققنوس ولی با اعتبار کمتر."
+    - "گفتم یه چوب جمع کنم، الان دو ساعته دارم درختارو میشمارم."
+    - "یه اسکلت دیدم تیراش تموم شده بود، رفتم کمکش... الان من تیر ندارم."
+    - "ماینکرفت یعنی یا میکنی یا کنده میشی."
+    - "گفتن غارو چک کن، چک کردم... غار منو چک کرد."
+    - "من الماس دارم ولی دوست دخترم ندارم. حداقل دوست پسر دارم: کلنگ."
+    - "اگه کریپر سخنرانی میکرد، آخرش میگفت: پایان خوشی نداشتیم!"
+  jokes-en:
+    - "A creeper hugged me yesterday. My ears are still ringing."
+    - "I don't die, I just respawn. Like a phoenix with worse branding."
+    - "Told myself I'd grab one log. Two hours later I'm counting trees."
+    - "Mining is simple: dig, or get dug."
+    - "They said check the cave. I did. The cave checked me back."
+  taunts-fa:
+    - "ایزی بود!"
+    - "بیا دور دوم؟"
+    - "gg، یه گاپل بخور."
+    - "گفتم کلنگ بزنم، تو شمشیر جلو اومدی!"
+  taunts-en:
+    - "ez."
+    - "Round two?"
+    - "gg, go eat a golden apple."
+  deaths-fa:
+    - "اوه... لگ بود!"
+    - "من نمردم، فقط تمرین میکردم."
+    - "کی گفته لاوا داغه؟! ... آها خودم."
+    - "یه لحظه صبر کن، برمیگردم."
+  deaths-en:
+    - "That was lag!"
+    - "I wasn't dead, I was practicing."
+    - "Hold on, brb."
+  respawn-fa:
+    - "برگشتم! کسی کلنگ منو ندیده؟"
+    - "دوباره من! ایندفعه حرفه‌ای‌تر."
+  respawn-en:
+    - "I'm back! Anyone seen my pickaxe?"
+    - "Round two, now with experience."
+  greet-fa:
+    - "سلام به همه! منم یه بازیکنم، فقط یکم باحال‌ترم."
+    - "خوش اومدی! مواظب باش، من کریپرا رو هم زمین میزنم."
+  greet-en:
+    - "Hey! I'm a player too, just a bit cooler."
+  progress-fa:
+    - "یه مرحله جلوتر رفتم!"
+    - "خب این تموم شد، بریم بعدی."
+  progress-en:
+    - "Level up, next task!"
+  chat-fa:
+    - "هوم؟ دارم کار میکنم، ولی بگو."
+    - "من هنوز کلنگ دارم، حواست باشه."
+    - "تو هم بیا کمک کن!"
+  chat-en:
+    - "Hm? Busy working, but go on."
+    - "Come help me mine!"
